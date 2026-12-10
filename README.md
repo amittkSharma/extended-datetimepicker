@@ -47,10 +47,6 @@ bower install extended-datetimepicker
 npm install extended-datetimepicker
 ```
 
-## Live Example
-
-Click [here] (http://rawgit.com/amittkSharma/extended-datetimepicker/master/index.html) to visualize live examples.
-
 ## Usage
 
 Add the plugin module as a dependency to your AngularJS module:
